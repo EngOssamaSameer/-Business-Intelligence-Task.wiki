@@ -3,6 +3,7 @@ First of all, The project team must contain 10 members.
 Secondly, The team will deliver two tasks: 
 
 1- Regression problem 
+
 2- Classification problem For the each task, You will 
 
  a. Bring your own dataset for each problem 
