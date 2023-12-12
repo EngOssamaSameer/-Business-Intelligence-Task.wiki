@@ -6,14 +6,14 @@ Secondly, The team will deliver two tasks:
 
 2- Classification problem For the each task, You will 
 
- a. Bring your own dataset for each problem 
+    a. Bring your own dataset for each problem 
 
- b. Perform all preprocessing steps needed 
+    b. Perform all preprocessing steps needed 
 
- c. Train & test your models 
+    c. Train & test your models 
 
- d. Predict the output of new values. 
+    d. Predict the output of new values. 
 
- d. visualize the dataset after performing the model (predicted results VS. actual results) 
+    e. visualize the dataset after performing the model (predicted results VS. actual results) 
 
- e. Evaluate your model (Use confusion matrix and accuracy for classification problem and R square and MAE / RMSE for regression problem ).
+    f. Evaluate your model (Use confusion matrix and accuracy for classification problem and R square and MAE / RMSE for regression problem ).
